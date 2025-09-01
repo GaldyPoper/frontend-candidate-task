@@ -1,0 +1,25 @@
+{
+  "name": "monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.3.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "lerna": "^7.0.0",
+    "typescript": "^5.0.0"
+  },
+  "scripts": {
+    "dev": "lerna run dev --parallel",
+    "dev:web": "yarn workspace @monorepo/web dev",
+    "dev:api": "yarn workspace @monorepo/api dev",
+    "build": "lerna run build",
+    "test": "lerna run test",
+    "lint": "lerna run lint",
+    "clean": "lerna run clean"
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "h1",
+    "title": "Epic Headshot - Valorant Ace",
+    "game": "Valorant",
+    "tags": ["headshot", "sniper", "clutch", "ace"],
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4",
+    "createdAt": "2025-01-12T18:25:43.511Z"
+  },
+  {
+    "id": "h2",
+    "title": "Clutch Play - CS:GO 1v4",
+    "game": "CS:GO",
+    "tags": ["clutch", "1v4", "pistol", "defuse"],
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_2mb.mp4",
+    "createdAt": "2025-01-13T10:15:22.123Z"
+  },
+  {
+    "id": "h3",
+    "title": "Ace Round - Valorant Rifle",
+    "game": "Valorant",
+    "tags": ["ace", "1v5", "rifle", "spray"],
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_5mb.mp4",
+    "createdAt": "2025-01-14T14:30:15.789Z"
+  },
+  {
+    "id": "h4",
+    "title": "Ninja Defuse - CS:GO Stealth",
+    "game": "CS:GO",
+    "tags": ["defuse", "ninja", "clutch", "stealth"],
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4",
+    "createdAt": "2025-01-15T09:45:33.456Z"
+  },
+  {
+    "id": "h5",
+    "title": "Flick Shot - Apex Legends",
+    "game": "Apex Legends",
+    "tags": ["flick", "sniper", "headshot", "long-range"],
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_2mb.mp4",
+    "createdAt": "2025-01-16T16:20:11.234Z"
+  },
+  {
+    "id": "h6",
+    "title": "Build Battle - Fortnite Victory",
+    "game": "Fortnite",
+    "tags": ["build", "battle", "victory", "construction"],
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_5mb.mp4",
+    "createdAt": "2025-01-17T12:10:55.678Z"
+  },
+  {
+    "id": "h7",
+    "title": "Team Fight - League of Legends",
+    "game": "League of Legends",
+    "tags": ["teamfight", "pentakill", "clutch", "team"],
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4",
+    "createdAt": "2025-01-18T20:05:42.901Z"
+  },
+  {
+    "id": "h8",
+    "title": "Dragon Steal - LoL Jungle",
+    "game": "League of Legends",
+    "tags": ["dragon", "steal", "jungle", "objective"],
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_2mb.mp4",
+    "createdAt": "2025-01-19T11:35:28.345Z"
+  },
+  {
+    "id": "h9",
+    "title": "Rocket Goal - Aerial Shot",
+    "game": "Rocket League",
+    "tags": ["goal", "aerial", "team", "soccer"],
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_5mb.mp4",
+    "createdAt": "2025-01-20T15:50:17.567Z"
+  },
+  {
+    "id": "h10",
+    "title": "Sniper Shot - Warzone Long Range",
+    "game": "Warzone",
+    "tags": ["sniper", "long-range", "headshot", "battle-royale"],
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4",
+    "createdAt": "2025-01-21T08:25:39.123Z"
+  },
+  {
+    "id": "h11",
+    "title": "Baron Steal - LoL Epic Play",
+    "game": "League of Legends",
+    "tags": ["baron", "steal", "jungle", "epic"],
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_2mb.mp4",
+    "createdAt": "2025-01-22T13:20:45.789Z"
+  },
+  {
+    "id": "h12",
+    "title": "Wall Run - Apex Movement",
+    "game": "Apex Legends",
+    "tags": ["movement", "wall-run", "parkour", "skill"],
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_5mb.mp4",
+    "createdAt": "2025-01-23T16:40:12.456Z"
+  },
+  {
+    "id": "h13",
+    "title": "Edit Course - Fortnite Pro",
+    "game": "Fortnite",
+    "tags": ["edit", "course", "building", "pro"],
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4",
+    "createdAt": "2025-01-24T09:15:33.123Z"
+  },
+  {
+    "id": "h14",
+    "title": "Spray Control - CS:GO Master",
+    "game": "CS:GO",
+    "tags": ["spray", "control", "rifle", "master"],
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_2mb.mp4",
+    "createdAt": "2025-01-25T14:30:22.789Z"
+  },
+  {
+    "id": "h15",
+    "title": "Operator Play - Valorant Sniper",
+    "game": "Valorant",
+    "tags": ["operator", "sniper", "one-tap", "precision"],
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_5mb.mp4",
+    "createdAt": "2025-01-26T11:45:18.567Z"
+  },
+  {
+    "id": "h16",
+    "title": "Gulag Win - Warzone 1v1",
+    "game": "Warzone",
+    "tags": ["gulag", "1v1", "battle-royale", "comeback"],
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4",
+    "createdAt": "2025-01-27T19:20:44.234Z"
+  },
+  {
+    "id": "h17",
+    "title": "Freestyle Goal - Rocket League",
+    "game": "Rocket League",
+    "tags": ["freestyle", "goal", "aerial", "skill"],
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_2mb.mp4",
+    "createdAt": "2025-01-28T08:10:55.901Z"
+  },
+  {
+    "id": "h18",
+    "title": "Smoke Play - CS:GO Tactics",
+    "game": "CS:GO",
+    "tags": ["smoke", "tactics", "team", "strategy"],
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_5mb.mp4",
+    "createdAt": "2025-01-29T15:35:27.678Z"
+  },
+  {
+    "id": "h19",
+    "title": "Ultimate Combo - Valorant Abilities",
+    "game": "Valorant",
+    "tags": ["ultimate", "combo", "abilities", "team"],
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4",
+    "createdAt": "2025-01-30T12:25:16.345Z"
+  },
+  {
+    "id": "h20",
+    "title": "Quadra Kill - LoL Team Fight",
+    "game": "League of Legends",
+    "tags": ["quadra", "kill", "teamfight", "carry"],
+    "thumbnail": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop",
+    "videoUrl": "https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_2mb.mp4",
+    "createdAt": "2025-01-31T17:50:39.012Z"
+  }
+]
