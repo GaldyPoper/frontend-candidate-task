@@ -1,6 +1,6 @@
 import { useContext, useState } from 'react'
 import { FiltersContext } from '../../context/FiltersContext'
-import { useFetchHighlights, useFiltersData } from '../../hooks'
+import { useFetchGames, useFetchHighlights, useFetchTags } from '../../hooks'
 import {
   NoHighlights,
   HighlightsList,
@@ -38,7 +38,8 @@ export default function HighlightsPage() {
     sortBy: sort?.sortBy,
     sortOrder: sort?.sortOrder,
   })
-  const { games, tags } = useFiltersData()
+  const { games } = useFetchGames()
+  const { tags } = useFetchTags()
 
   return (
     <div className={styles.page}>
