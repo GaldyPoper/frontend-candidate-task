@@ -1,4 +1,4 @@
-import HighlightCard from './HighlightCard'
+import { HighlightCard } from '.'
 import { Highlight } from '@monorepo/shared/types'
 
 import styles from '../styles/HighlightsList.module.scss'

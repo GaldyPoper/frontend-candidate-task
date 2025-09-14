@@ -1,10 +1,11 @@
 import Link from 'next/link'
 import type { Highlight } from '@monorepo/shared/types'
 import Image from 'next/image'
+import { GameAndDate, Tags } from '.'
 
 import styles from '../styles/HighlightCard.module.scss'
 
-export default function HighlightCard({
+function HighlightCard({
   highlight,
   priority = false,
 }: {
@@ -32,21 +33,11 @@ export default function HighlightCard({
       <div className={styles.meta}>
         {/* TODO: Display title */}
         <p className={styles.title}>{highlight.title}</p>
-
-        {/* TODO: Display tags */}
-        <p className={styles.tags}>
-          {highlight.tags.map((tag) => (
-            <span key={tag}>{tag}</span>
-          ))}
-        </p>
-        {/* TODO: Display game and date */}
-        <p className={styles.info}>
-          <span className={styles.game}>{highlight.game}</span> -{' '}
-          <span className={styles.date}>
-            {new Date(highlight.createdAt).toLocaleDateString()}
-          </span>
-        </p>
+        <Tags tags={highlight.tags} />
+        <GameAndDate game={highlight.game} date={highlight.createdAt} />
       </div>
     </Link>
   )
 }
+
+export { HighlightCard }
