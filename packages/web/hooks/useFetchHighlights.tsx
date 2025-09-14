@@ -7,6 +7,8 @@ type UseFetchHighlightsProps = {
   tag?: string
   page?: number
   limit?: number
+  sortBy?: string
+  sortOrder?: string
 }
 
 function useFetchHighlights({
@@ -15,6 +17,8 @@ function useFetchHighlights({
   search,
   game,
   tag,
+  sortBy,
+  sortOrder,
 }: UseFetchHighlightsProps) {
   const [highlights, setHighlights] = useState<Highlight[]>([])
   const [meta, setMeta] = useState<Meta | null>(null)
@@ -25,6 +29,8 @@ function useFetchHighlights({
   if (tag) params.append('tag', tag)
   if (page) params.append('page', String(page))
   if (limit) params.append('limit', String(limit))
+  if (sortBy) params.append('sortBy', sortBy)
+  if (sortOrder) params.append('sortOrder', sortOrder)
   const url = `http://localhost:4000/api/highlights?${params.toString()}`
 
   useEffect(() => {
