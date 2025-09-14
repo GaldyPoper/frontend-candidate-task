@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Highlight } from '@monorepo/shared/types'
+import { Highlight, Meta } from '@monorepo/shared/types'
 
 type UseFetchHighlightsProps = {
   search?: string
@@ -17,6 +17,7 @@ function useFetchHighlights({
   tag,
 }: UseFetchHighlightsProps) {
   const [highlights, setHighlights] = useState<Highlight[]>([])
+  const [meta, setMeta] = useState<Meta | null>(null)
 
   const params = new URLSearchParams()
   if (search) params.append('search', search)
@@ -31,11 +32,12 @@ function useFetchHighlights({
       const response = await fetch(url)
       const data = await response.json()
       setHighlights(data.data)
+      setMeta(data.meta)
     }
     fetchHighlights()
   }, [url])
 
-  return highlights
+  return { highlights, meta }
 }
 
 export { useFetchHighlights }

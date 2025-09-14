@@ -3,7 +3,7 @@ import { Highlight } from '@monorepo/shared/types'
 import { useFetchHighlights } from '.'
 
 function useFiltersData() {
-  const highlights = useFetchHighlights({})
+  const { highlights } = useFetchHighlights({})
   const [games, setGames] = useState<string[]>([])
   const [tags, setTags] = useState<string[]>([])
 

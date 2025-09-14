@@ -1,13 +1,25 @@
-import { useContext } from 'react'
+import { useContext, useState } from 'react'
 import { FiltersContext } from '../../context/FiltersContext'
 import { useFetchHighlights, useFiltersData } from '../../hooks'
-import { NoHighlights, HighlightsList, FilterSelect } from '../../components'
+import {
+  NoHighlights,
+  HighlightsList,
+  FilterSelect,
+  Pagination,
+} from '../../components'
 
 import styles from '../../styles/Highlights.module.scss'
 
+const pageSize = 5
+
 export default function HighlightsPage() {
   const { filters, setFilters } = useContext(FiltersContext)
-  const highlights = useFetchHighlights({ ...filters })
+  const [currentPage, setCurrentPage] = useState<number>(1)
+  const { highlights, meta } = useFetchHighlights({
+    ...filters,
+    page: currentPage,
+    limit: pageSize,
+  })
   const { games, tags } = useFiltersData()
 
   return (
@@ -49,6 +61,13 @@ export default function HighlightsPage() {
       )}
 
       {/* TODO: Add pagination */}
+      {meta ? (
+        <Pagination
+          meta={meta}
+          onPageChange={setCurrentPage}
+          currentPage={currentPage}
+        />
+      ) : null}
     </div>
   )
 }

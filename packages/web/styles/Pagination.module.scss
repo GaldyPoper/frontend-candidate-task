@@ -1,0 +1,22 @@
+.pagination {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+
+  .button {
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+    &.active,
+    &:hover {
+      background-color: #5b0101;
+      color: #fff;
+    }
+  }
+}
