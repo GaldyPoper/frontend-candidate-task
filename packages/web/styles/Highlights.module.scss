@@ -1,9 +1,14 @@
 .page {
   padding: 24px;
-  
+
   // TODO: Add responsive grid styles
-  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+  }
+
   // TODO: Add filter controls styles
-  
+
   // TODO: Add pagination styles
 }
