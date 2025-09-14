@@ -13,6 +13,7 @@ function NoHighlights() {
       </span>
       <span> - game: {filters.game}</span>
       <span> - tag: {filters.tag}</span>
+      <span> - search by title: {filters.search}</span>
     </p>
   )
 }

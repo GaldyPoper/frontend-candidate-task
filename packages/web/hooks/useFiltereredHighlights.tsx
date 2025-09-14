@@ -9,13 +9,18 @@ type UseFilteredHighlightsProps = {
 function useFilteredHighlights({ highlights }: UseFilteredHighlightsProps) {
   const { filters } = useContext(FiltersContext)
 
-  const shouldApplyFilters = filters.game || filters.tag
+  const shouldApplyFilters = filters.game || filters.tag || filters.search
 
   const filteredHighlights = shouldApplyFilters
     ? highlights?.filter((highlight) => {
         return (
           (filters.game ? highlight.game === filters.game : true) &&
-          (filters.tag ? highlight.tags.includes(filters.tag ?? '') : true)
+          (filters.tag ? highlight.tags.includes(filters.tag ?? '') : true) &&
+          (filters.search
+            ? highlight.title
+                .toLowerCase()
+                .includes(filters.search.toLowerCase())
+            : true)
         )
       })
     : highlights

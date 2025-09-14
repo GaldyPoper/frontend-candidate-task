@@ -21,9 +21,15 @@ export default function HighlightsPage() {
     <div className={styles.page}>
       <div className={styles.head}>
         <h1>Highlights</h1>
-        {/* TODO: Add search input */}
-        {/* TODO: Add game filter dropdown */}
+
         <div className={styles.filters}>
+          {/* TODO: Add search input */}
+          <input
+            onChange={(e) => setFilters({ ...filters, search: e.target.value })}
+            placeholder="Search"
+            className={styles.search}
+          />
+          {/* TODO: Add game filter dropdown */}
           <FilterSelect
             onChange={(e) => setFilters({ ...filters, game: e.target.value })}
             options={games}
