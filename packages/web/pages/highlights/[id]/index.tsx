@@ -1,6 +1,6 @@
 import { GetServerSideProps } from 'next'
 import { useFetchGame } from '../../../hooks'
-import { GameAndDate, Tags, RelatedGames } from '../../../components'
+import { GameAndDate, Tags, RelatedGames, Likes } from '../../../components'
 import router from 'next/router'
 
 import styles from '../../../styles/HighlightDetailPage.module.scss'
@@ -33,7 +33,7 @@ function HighlightDetailPage({ id }: HighlightDetailPageProps) {
         />
       </div>
       <Tags tags={game.tags} />
-
+      <Likes likes={game.likes || 0} id={id} />
       <RelatedGames game={game.game} id={id} />
     </div>
   )

@@ -50,7 +50,6 @@ app.get('/api/highlights', (req: Request, res: Response) => {
 
     // TODO: Implement search functionality
     if (search) {
-      console.log('api search: ', search)
       items = items.filter((h: any) =>
         h.title.toLowerCase().includes((search as string).toLowerCase())
       )
@@ -150,3 +149,35 @@ app.get('/api/health', (req: Request, res: Response) => {
 
 const PORT = process.env.PORT || 4000
 app.listen(PORT, () => console.log(`API running at http://localhost:${PORT}`))
+
+// POST /api/highlights/:id/like - Like a highlight
+app.post('/api/highlights/:id/like', (req: Request, res: Response) => {
+  try {
+    const items = readData()
+    const item = items.find((h: any) => h.id === req.params.id)
+    if (!item.likes) {
+      item.likes = 1
+    } else {
+      item.likes++
+    }
+    writeData(items)
+    res.json(item)
+  } catch (error) {
+    res.status(500).json({ error: 'Internal server error' })
+  }
+})
+
+// POST /api/highlights/:id/unlike - Unlike a highlight
+app.post('/api/highlights/:id/unlike', (req: Request, res: Response) => {
+  try {
+    const items = readData()
+    const item = items.find((h: any) => h.id === req.params.id)
+    if (!item.likes || item.likes > 0) {
+      item.likes--
+    }
+    writeData(items)
+    res.json(item)
+  } catch (error) {
+    res.status(500).json({ error: 'Internal server error' })
+  }
+})
