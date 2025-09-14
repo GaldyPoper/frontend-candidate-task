@@ -1,21 +1,14 @@
 import { useContext } from 'react'
 import { FiltersContext } from '../../context/FiltersContext'
-import {
-  useFetchHighlights,
-  useFiltersData,
-  useFilteredHighlights,
-} from '../../hooks'
+import { useFetchHighlights, useFiltersData } from '../../hooks'
 import { NoHighlights, HighlightsList, FilterSelect } from '../../components'
 
 import styles from '../../styles/Highlights.module.scss'
 
 export default function HighlightsPage() {
   const { filters, setFilters } = useContext(FiltersContext)
-  const highlights = useFetchHighlights()
-  const { games, tags } = useFiltersData({ highlights })
-  const { filteredHighlights } = useFilteredHighlights({
-    highlights,
-  })
+  const highlights = useFetchHighlights({ ...filters })
+  const { games, tags } = useFiltersData()
 
   return (
     <div className={styles.page}>
@@ -30,23 +23,27 @@ export default function HighlightsPage() {
             className={styles.search}
           />
           {/* TODO: Add game filter dropdown */}
-          <FilterSelect
-            onChange={(e) => setFilters({ ...filters, game: e.target.value })}
-            options={games}
-            defaultOption="All Games"
-          />
+          {games?.length > 0 ? (
+            <FilterSelect
+              onChange={(e) => setFilters({ ...filters, game: e.target.value })}
+              options={games}
+              defaultOption="All Games"
+            />
+          ) : null}
           {/* TODO: Add tag filter */}
-          <FilterSelect
-            onChange={(e) => setFilters({ ...filters, tag: e.target.value })}
-            options={tags}
-            defaultOption="All Tags"
-          />{' '}
+          {tags?.length > 0 ? (
+            <FilterSelect
+              onChange={(e) => setFilters({ ...filters, tag: e.target.value })}
+              options={tags}
+              defaultOption="All Tags"
+            />
+          ) : null}
         </div>
       </div>
 
       {/* TODO: Fetch and display highlights in responsive grid */}
-      {filteredHighlights?.length && filteredHighlights.length > 0 ? (
-        <HighlightsList highlights={filteredHighlights} />
+      {highlights?.length && highlights.length > 0 ? (
+        <HighlightsList highlights={highlights} />
       ) : (
         <NoHighlights />
       )}

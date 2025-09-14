@@ -10,9 +10,15 @@ type HighlightsListProps = {
 function HighlightsList({ highlights }: HighlightsListProps) {
   return (
     <div className={styles.grid}>
-      {highlights.map((highlight) => (
-        <HighlightCard key={highlight.id} highlight={highlight} />
-      ))}
+      {highlights.map((highlight, index) => {
+        return (
+          <HighlightCard
+            key={highlight.id}
+            highlight={highlight}
+            priority={index < 10}
+          />
+        )
+      })}
     </div>
   )
 }

@@ -4,7 +4,13 @@ import Image from 'next/image'
 
 import styles from '../styles/HighlightCard.module.scss'
 
-export default function HighlightCard({ highlight }: { highlight: Highlight }) {
+export default function HighlightCard({
+  highlight,
+  priority = false,
+}: {
+  highlight: Highlight
+  priority?: boolean
+}) {
   return (
     <Link href={`/highlights/${highlight.id}`} className={styles.card}>
       {/* TODO: Add thumbnail image with lazy loading */}
@@ -15,6 +21,8 @@ export default function HighlightCard({ highlight }: { highlight: Highlight }) {
           width={400}
           height={300}
           className={styles.thumbnail}
+          loading={priority ? 'eager' : 'lazy'}
+          priority={priority}
         />
         <div className={styles.thumbnailOverlay}>
           <button>More info</button>

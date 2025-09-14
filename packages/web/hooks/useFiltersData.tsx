@@ -1,16 +1,14 @@
 import { useEffect, useState } from 'react'
 import { Highlight } from '@monorepo/shared/types'
+import { useFetchHighlights } from '.'
 
-type UseFiltersDataProps = {
-  highlights?: Highlight[]
-}
-
-function useFiltersData({ highlights }: UseFiltersDataProps) {
+function useFiltersData() {
+  const highlights = useFetchHighlights({})
   const [games, setGames] = useState<string[]>([])
   const [tags, setTags] = useState<string[]>([])
 
   useEffect(() => {
-    if (!highlights || highlights.length === 0) return
+    if (!highlights.length) return
     const gamesList: string[] = []
     const tagsList: string[] = []
     highlights.forEach((highlight: Highlight) => {
