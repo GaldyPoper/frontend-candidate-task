@@ -1,40 +1,49 @@
-import { useContext, useEffect, useState } from 'react'
+import { useContext } from 'react'
 import { FiltersContext } from '../../context/FiltersContext'
-import { Highlight } from '@monorepo/shared/types'
-import HighlightCard from '../../components/HighlightCard'
+import {
+  useFetchHighlights,
+  useFiltersData,
+  useFilteredHighlights,
+} from '../../hooks'
+import { NoHighlights, HighlightsList, FilterSelect } from '../../components'
+
 import styles from '../../styles/Highlights.module.scss'
 
 export default function HighlightsPage() {
   const { filters, setFilters } = useContext(FiltersContext)
-  const [highlights, setHighlights] = useState<Highlight[]>([])
-
-  useEffect(() => {
-    const fetchHighlights = async () => {
-      const response = await fetch(`http://localhost:4000/api/highlights`)
-      const data = await response.json()
-      setHighlights(data.data)
-    }
-    fetchHighlights()
-  }, [])
-
-  console.log('HighlightsPage filters', highlights)
+  const highlights = useFetchHighlights()
+  const { games, tags } = useFiltersData({ highlights })
+  const { filteredHighlights } = useFilteredHighlights({
+    highlights,
+  })
 
   return (
     <div className={styles.page}>
-      <h1>Highlights</h1>
-
-      {/* TODO: Add search input */}
-
-      {/* TODO: Add game filter dropdown */}
-
-      {/* TODO: Add tag filter */}
+      <div className={styles.head}>
+        <h1>Highlights</h1>
+        {/* TODO: Add search input */}
+        {/* TODO: Add game filter dropdown */}
+        <div className={styles.filters}>
+          <FilterSelect
+            onChange={(e) => setFilters({ ...filters, game: e.target.value })}
+            options={games}
+            defaultOption="All Games"
+          />
+          {/* TODO: Add tag filter */}
+          <FilterSelect
+            onChange={(e) => setFilters({ ...filters, tag: e.target.value })}
+            options={tags}
+            defaultOption="All Tags"
+          />{' '}
+        </div>
+      </div>
 
       {/* TODO: Fetch and display highlights in responsive grid */}
-      <div className={styles.grid}>
-        {highlights.map((highlight) => (
-          <HighlightCard key={highlight.id} highlight={highlight} />
-        ))}
-      </div>
+      {filteredHighlights?.length && filteredHighlights.length > 0 ? (
+        <HighlightsList highlights={filteredHighlights} />
+      ) : (
+        <NoHighlights />
+      )}
 
       {/* TODO: Add pagination */}
     </div>
