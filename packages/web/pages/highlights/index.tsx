@@ -24,7 +24,7 @@ const sortOptions = [
 ]
 
 export default function HighlightsPage() {
-  const { filters, setFilters } = useContext(FiltersContext)
+  const { filters, handleFiltersChange } = useContext(FiltersContext)
   const [currentPage, setCurrentPage] = useState<number>(1)
   const [sort, setSort] = useState<(typeof sortOptions)[0]>({
     label: '',
@@ -48,25 +48,28 @@ export default function HighlightsPage() {
       <div className={styles.actions}>
         {/* TODO: Add search input */}
         <input
-          onChange={(e) => setFilters({ ...filters, search: e.target.value })}
+          onChange={(e) => handleFiltersChange(e, 'search')}
           placeholder="Search by title"
           className={styles.search}
+          value={filters?.search || ''}
         />
         {/* TODO: Add game filter dropdown */}
 
         {games?.length > 0 ? (
           <FilterSelect
-            onChange={(e) => setFilters({ ...filters, game: e.target.value })}
+            onChange={(e) => handleFiltersChange(e, 'game')}
             options={games}
             defaultOption="All Games"
+            value={filters?.game || ''}
           />
         ) : null}
         {/* TODO: Add tag filter */}
         {tags?.length > 0 ? (
           <FilterSelect
-            onChange={(e) => setFilters({ ...filters, tag: e.target.value })}
+            onChange={(e) => handleFiltersChange(e, 'tag')}
             options={tags}
             defaultOption="All Tags"
+            value={filters?.tag || ''}
           />
         ) : null}
 
