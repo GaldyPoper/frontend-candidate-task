@@ -1,0 +1,14 @@
+.info {
+  // TODO: Add info styles
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  .game {
+    font-weight: bold;
+  }
+
+  .date {
+    color: #666;
+  }
+}

@@ -1,0 +1,9 @@
+.noHighlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  span:not(:first-child) {
+    margin-left: 1rem;
+  }
+}

@@ -1,0 +1,40 @@
+.container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+
+  .backButton {
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #e0e0e0;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #000;
+    text-decoration: none;
+    margin-left: auto;
+    display: block;
+  }
+
+  .backButton:hover {
+    background-color: #e0e0e0;
+  }
+
+  .videoContainer {
+    width: 100%;
+    display: block;
+
+    .video {
+      width: 100%;
+      aspect-ratio: 16/9;
+    }
+  }
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+}

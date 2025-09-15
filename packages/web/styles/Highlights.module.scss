@@ -1,9 +1,37 @@
 .page {
-  padding: 24px;
-  
-  // TODO: Add responsive grid styles
-  
-  // TODO: Add filter controls styles
-  
+  padding: 1.5rem;
+
+  .actions {
+    margin-bottom: 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+
+    .search {
+      padding: 0.5rem 1rem;
+      border-radius: 0.5rem;
+      border: 1px solid #e0e0e0;
+    }
+
+    @media (min-width: 450px) {
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+
+      .search {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (min-width: 600px) {
+      .search {
+        grid-column: auto;
+      }
+    }
+
+    // TODO: Add filter controls styles
+  }
+
   // TODO: Add pagination styles
 }

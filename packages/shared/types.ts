@@ -6,4 +6,12 @@ export type Highlight = {
   thumbnail: string
   videoUrl: string
   createdAt: string
+  likes: number
+}
+
+export type Meta = {
+  total: number
+  page: number
+  limit: number
+  totalPages: number
 }

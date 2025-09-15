@@ -1,0 +1,12 @@
+.tags {
+  // TODO: Add tag styles
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  span {
+    background-color: lightsalmon;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+  }
+}
